@@ -1,0 +1,20 @@
+/* Figure out 5 or more DIFFERENT ways to fill in the blank 
+   to produce the desired output */
+
+h1, #unique {
+    font-family: Helvetica;
+    font-size: 300%;
+    color: #ffd63e;
+    text-align: center;
+    padding: 25px;
+    border: 3px solid black;
+}
+
+/* Record your solutions here:
+   #1 - I added 'border: 3px solid black' under the selector
+   #2 - I added 'padding: 25px' under the selector
+   #3 - I changed the selector to 'h1'
+   #4 - I changed the selector to '#unique'
+   #5 - I changed the selector to 'h1, #unique'
+
+   e.g. - .pika               */

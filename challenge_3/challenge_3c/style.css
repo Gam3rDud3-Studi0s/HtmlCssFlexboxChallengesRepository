@@ -1,0 +1,32 @@
+h1 {
+	font-family: Helvetica;
+	text-align: center;
+}
+
+img {
+	width: 100px;
+}
+
+div div {
+	margin: auto;
+	height: 250px;
+}
+
+#big_div {
+	border: 5px solid black;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+}
+
+#sub_div1{
+	align-content: start;
+}
+
+#sub_div2{
+	align-content: center;
+}
+
+#sub_div3{
+	align-content: end;
+}
